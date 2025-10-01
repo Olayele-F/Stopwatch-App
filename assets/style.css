@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: red;
+}
+
+#timer{
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+    font-size: 60px;
+}
+
+.buttons{
+    display: flex;
+    column-gap: 50px;
+    justify-content: center;
+}
+
+/* from here on, the buttons are styled and hover effects are added */
+#startBtn{
+    background-color: yellow;
+    border-radius: 50px;
+    border: none;
+    padding: 20px;
+    margin-top: 100px;
+    margin-bottom: 14px;
+    font-weight: bold;
+}
+
+#startBtn:hover {
+  background-color: lightblue;
+  transform: scale(1.05);
+}
+
+#stopBtn{
+    background-color: yellow;
+    border-radius: 50px;
+    border: none;
+    padding: 20px;
+    margin-top: 100px;
+    margin-bottom: 14px;
+    font-weight: bold;
+}
+
+#stopBtn:hover {
+  background-color: lightblue;
+  transform: scale(1.05);
+}
+
+#resetBtn{
+    background-color: yellow;
+    border-radius: 50px;
+    border: none;
+    padding: 20px;
+    margin-top: 100px;
+    margin-bottom: 14px;
+    font-weight: bold;
+}
+
+#resetBtn:hover {
+  background-color: lightblue;
+  transform: scale(1.05);
+}
+
+/* for responsivness, the below */
+
+@media screen and (max-width: 376px){ 
+    .stopwatch{
+        display: grid;
+         justify-content: center;
+        
+    }
+    .buttons{
+        column-gap: 10px;
+    }
+}
+
+@media screen and (max-width: 435px){ 
+    .stopwatch{
+        display: grid;
+         justify-content: center;
+        
+    }
+    .buttons{
+        column-gap: 20px;
+    }
+}
