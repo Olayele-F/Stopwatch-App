@@ -70,7 +70,7 @@
     .stopwatch{
         display: grid;
          justify-content: center;
-        
+        font-size: xx-large;
     }
     .buttons{
         column-gap: 10px;
@@ -81,7 +81,7 @@
     .stopwatch{
         display: grid;
          justify-content: center;
-        
+        font-size: xx-large;
     }
     .buttons{
         column-gap: 20px;
